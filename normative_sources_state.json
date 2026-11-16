@@ -1,37 +1,38 @@
 {
   "boe-disposiciones-generales": {
     "url": "https://www.boe.es/rss/boe.php?s=1",
-    "checked_at": "2026-11-01T11:53:55+00:00",
-    "last_successful_check": "2026-11-01T11:53:55+00:00",
+    "checked_at": "2026-11-16T13:46:27+00:00",
+    "last_successful_check": "2026-11-16T13:46:27+00:00",
     "status": "ok",
     "entries": {
-      "https://www.boe.es/boe/dias/2026/10/31/": {
-        "fingerprint": "9d65e0dd62e3ab22961d2b7d503851d5d0bfd0a707f9e8d6e841ab645a23a9ba",
+      "https://www.boe.es/boe/dias/2026/11/16/": {
+        "fingerprint": "6f6df608c630adca694a7e63abddf085676ab831432f1461f2467f59893ce0b1",
         "title": "Sumario"
       },
-      "https://www.boe.es/boe/dias/2026/10/31/pdfs/BOE-A-2026-22790.pdf": {
-        "fingerprint": "4ce2e29fdccbf451fc838fdc4ada62259d61f3f50da818548a029d0f45c93e00",
-        "title": "Resolución de 30 de octubre de 2026, de la Presidencia del Comisionado para el Mercado de Tabacos, por la que se publican los precios de venta al público de determinadas labores de tabaco en Expendedurías de Tabaco y Timbre del área del Monopolio."
+      "https://www.boe.es/boe/dias/2026/11/16/pdfs/BOE-A-2026-23894.pdf": {
+        "fingerprint": "241abe7ecc0e03de447cd89143524688b6798c22a5f0f0ab7fdaf0f460dbd730",
+        "title": "Orden EFD/1217/2026, de 11 de noviembre, por la que se aprueba el Reglamento de Funcionamiento de la Comisión Estatal Estratégica de la Formación Profesional."
       },
-      "https://www.boe.es/boe/dias/2026/10/31/pdfs/BOE-A-2026-22791.pdf": {
-        "fingerprint": "6518e00d548432e692e363f5b107e417f115c6cd56c4d5f56ca9a6f783abffd4",
-        "title": "Real Decreto 923/2026, de 28 de octubre, por el que se regula la concesión directa de subvenciones a favor de determinadas entidades y asociaciones para proyectos dirigidos a la población joven con el fin de reforzar su adhesión a los valores democráticos, la confianza en las instituciones públicas, frenar la polarización, combatir la desinformación y promover su participación como sujetos activos de la sociedad."
+      "https://www.boe.es/boe/dias/2026/11/16/pdfs/BOE-A-2026-23895.pdf": {
+        "fingerprint": "cb0f189e4e441acf417530782e7afd21ccd1ed6b3e385eb69dda6ab51421c94d",
+        "title": "Resolución de 11 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se publican los nuevos precios de venta, antes de impuestos, de los gases licuados del petróleo por canalización."
       },
-      "https://www.boe.es/boe/dias/2026/10/31/pdfs/BOE-A-2026-22792.pdf": {
-        "fingerprint": "e27c8ac3299b06bc7f828366940cbd030639e7e21ba2cedab46fd7660035bc5d",
-        "title": "Orden TED/1149/2026, de 30 de octubre, por la que se establecen los cargos del sistema gasista y la retribución y los cánones de los almacenamientos subterráneos básicos para el año de gas 2027."
+      "https://www.boe.es/boe/dias/2026/11/16/pdfs/BOE-A-2026-23896.pdf": {
+        "fingerprint": "e078844faac099cc30f36063181ef08fe36f3b81295b0b9fb84d79991a609c99",
+        "title": "Resolución de 12 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se publican los nuevos precios máximos de venta, antes de impuestos, del butano comercial envasado en envases de carga igual o superior a 8 kg, e inferior a 20 kg, excluidos los envases de mezcla para usos de los gases licuados del petróleo como carburante."
       },
-      "https://www.boe.es/boe/dias/2026/10/31/pdfs/BOE-A-2026-22793.pdf": {
-        "fingerprint": "9bdb2e850c789141f75788b9d3101d9e932d1f7f3bedcbe252c09366c4bb08b0",
-        "title": "Orden SND/1150/2026, de 21 de octubre, por la que se corrigen errores en la Orden SND/1053/2026, de 1 de octubre, por la que se procede a la actualización en 2026 del sistema de precios de referencia de medicamentos en el Sistema Nacional de Salud."
+      "https://www.boe.es/boe/dias/2026/11/16/pdfs/BOE-A-2026-23897.pdf": {
+        "fingerprint": "2f17a1f486aa6a72cf6a43032e53a205cb8fded36d6140e8851ba34e2e5f868e",
+        "title": "Sentencia de 15 de octubre de 2026, de la Sala Tercera del Tribunal Supremo, que estima el recurso contencioso-administrativo 396/2025, interpuesto en nombre y representación de la Asociación Regional Andaluza de Productores de Ganado Porcino y de la Dehesa Española contra el Real Decreto 809/2025, de 16 de septiembre, por el que se modifica el Real Decreto 1135/2002, de 31 de octubre, relativo a las normas mínimas para la protección de cerdos."
       }
     }
   },
   "bocm-ultimos-boletines": {
     "url": "https://www.bocm.es/boletines.rss",
-    "checked_at": "2026-11-01T11:53:56+00:00",
+    "checked_at": "2026-11-16T13:46:58+00:00",
     "last_successful_check": "2026-11-01T11:53:56+00:00",
-    "status": "ok",
+    "status": "error",
+    "error": "Error consultando https://www.bocm.es/boletines.rss: The read operation timed out",
     "entries": {
       "967157 at https://www.bocm.es": {
         "fingerprint": "17c7bb4901bc77b7a4141b84533fbceb0f5a0c026daf74e03c6c104d1ef0b4ae",
@@ -117,7 +118,7 @@
   },
   "comunidad-madrid-novedades": {
     "url": "https://www.comunidad.madrid/rss.xml?q=/rss.xml",
-    "checked_at": "2026-11-01T11:53:57+00:00",
+    "checked_at": "2026-11-16T13:46:58+00:00",
     "last_successful_check": "2026-10-18T15:57:39+00:00",
     "status": "error",
     "error": "Error consultando https://www.comunidad.madrid/rss.xml?q=/rss.xml: HTTP Error 404: Not Found",
@@ -166,20 +167,20 @@
   },
   "inss-prestacion-nacimiento-cuidado": {
     "url": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/6b96a085-4dc0-47af-b2cb-97e00716791e",
-    "checked_at": "2026-11-01T11:53:57+00:00",
-    "last_successful_check": "2026-11-01T11:53:57+00:00",
+    "checked_at": "2026-11-16T13:46:58+00:00",
+    "last_successful_check": "2026-11-16T13:46:58+00:00",
     "status": "ok",
     "entries": {
       "inss-prestacion-nacimiento-cuidado": {
-        "fingerprint": "16afc489c9241f62dee8bec3c52dfad7f83245f7c8932c755e5ba68e0599d79e",
-        "title": "Seguridad Social: Benefits / Pensions for Workers"
+        "fingerprint": "cf7db39ef2b177c9c9237a68bf364ff84b093c5e533fa2dab1cf8ed4ed0853f2",
+        "title": "Seguridad Social: Prestaciones / Pensiones de Trabajadores"
       }
     }
   },
   "justicia-inscripcion-nacimiento": {
     "url": "https://www.mjusticia.gob.es/es/ciudadania/tramites/inscripcion-nacimiento",
-    "checked_at": "2026-11-01T11:53:59+00:00",
-    "last_successful_check": "2026-11-01T11:53:59+00:00",
+    "checked_at": "2026-11-16T13:47:00+00:00",
+    "last_successful_check": "2026-11-16T13:47:00+00:00",
     "status": "ok",
     "entries": {
       "justicia-inscripcion-nacimiento": {
@@ -190,19 +191,19 @@
   },
   "aeat-ayuda-manuales": {
     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos.html",
-    "checked_at": "2026-11-01T11:53:59+00:00",
-    "last_successful_check": "2026-11-01T11:53:59+00:00",
+    "checked_at": "2026-11-16T13:47:00+00:00",
+    "last_successful_check": "2026-11-16T13:47:00+00:00",
     "status": "ok",
     "entries": {
       "aeat-ayuda-manuales": {
-        "fingerprint": "5d6e6ab5f6893b2b13c96f7480b7aba3729d0e87e801999765c4518df7ca1d67",
-        "title": ": Manuales, vídeos y folletos"
+        "fingerprint": "53da3a8e3a1cd0989c9268be4eaf27f577ebe052e79119025607da514e1306a6",
+        "title": "Agencia Tributaria: Manuales, vídeos y folletos"
       }
     }
   },
   "madrid-ayudas-natalidad": {
     "url": "https://www.comunidad.madrid/asuntos-sociales/ayudas-economicas-natalidad?q=/asuntos-sociales/ayudas-economicas-natalidad",
-    "checked_at": "2026-11-01T11:53:59+00:00",
+    "checked_at": "2026-11-16T13:47:00+00:00",
     "last_successful_check": "2026-10-18T15:57:41+00:00",
     "status": "error",
     "error": "Error consultando https://www.comunidad.madrid/asuntos-sociales/ayudas-economicas-natalidad?q=/asuntos-sociales/ayudas-economicas-natalidad: HTTP Error 404: Not Found",
@@ -215,7 +216,7 @@
   },
   "madrid-admision-escuelas-infantiles": {
     "url": "https://www.comunidad.madrid/educacion/haz-tu-solicitud-admision-primer-ciclo-educacion-infantil?q=/educacion/haz-tu-solicitud-admision-primer-ciclo-educacion-infantil",
-    "checked_at": "2026-11-01T11:53:59+00:00",
+    "checked_at": "2026-11-16T13:47:00+00:00",
     "last_successful_check": "2026-10-18T15:57:42+00:00",
     "status": "error",
     "error": "Error consultando https://www.comunidad.madrid/educacion/haz-tu-solicitud-admision-primer-ciclo-educacion-infantil?q=/educacion/haz-tu-solicitud-admision-primer-ciclo-educacion-infantil: HTTP Error 404: Not Found",
@@ -228,7 +229,7 @@
   },
   "madrid-becas-primer-ciclo-infantil": {
     "url": "https://www.comunidad.madrid/educacion/becas-primer-ciclo-educacion-infantil-centros-privados-autorizados?q=/educacion/becas-primer-ciclo-educacion-infantil-centros-privados-autorizados",
-    "checked_at": "2026-11-01T11:53:59+00:00",
+    "checked_at": "2026-11-16T13:47:00+00:00",
     "last_successful_check": "2026-10-18T15:57:42+00:00",
     "status": "error",
     "error": "Error consultando https://www.comunidad.madrid/educacion/becas-primer-ciclo-educacion-infantil-centros-privados-autorizados?q=/educacion/becas-primer-ciclo-educacion-infantil-centros-privados-autorizados: HTTP Error 404: Not Found",
@@ -241,7 +242,7 @@
   },
   "madrid-tarjeta-sanitaria": {
     "url": "https://www.comunidad.madrid/salud/tarjeta-sanitaria?q=/salud/tarjeta-sanitaria",
-    "checked_at": "2026-11-01T11:54:00+00:00",
+    "checked_at": "2026-11-16T13:47:00+00:00",
     "last_successful_check": "2026-10-18T15:57:42+00:00",
     "status": "error",
     "error": "Error consultando https://www.comunidad.madrid/salud/tarjeta-sanitaria?q=/salud/tarjeta-sanitaria: HTTP Error 404: Not Found",
