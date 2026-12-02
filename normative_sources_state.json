@@ -1,35 +1,27 @@
 {
   "boe-disposiciones-generales": {
     "url": "https://www.boe.es/rss/boe.php?s=1",
-    "checked_at": "2026-11-16T13:46:27+00:00",
-    "last_successful_check": "2026-11-16T13:46:27+00:00",
+    "checked_at": "2026-12-01T23:59:44+00:00",
+    "last_successful_check": "2026-12-01T23:59:44+00:00",
     "status": "ok",
     "entries": {
-      "https://www.boe.es/boe/dias/2026/11/16/": {
-        "fingerprint": "6f6df608c630adca694a7e63abddf085676ab831432f1461f2467f59893ce0b1",
+      "https://www.boe.es/boe/dias/2026/12/01/": {
+        "fingerprint": "1e752b4ca6b94620b211fc7e4a82ff79b3afaea1a8fbdd4b5da1e33b7110649a",
         "title": "Sumario"
       },
-      "https://www.boe.es/boe/dias/2026/11/16/pdfs/BOE-A-2026-23894.pdf": {
-        "fingerprint": "241abe7ecc0e03de447cd89143524688b6798c22a5f0f0ab7fdaf0f460dbd730",
-        "title": "Orden EFD/1217/2026, de 11 de noviembre, por la que se aprueba el Reglamento de Funcionamiento de la Comisión Estatal Estratégica de la Formación Profesional."
+      "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25183.pdf": {
+        "fingerprint": "8fae1492ce3edd7f8b71ce7ddfe31942cb1ad8c654a85360b55efcf313d137c8",
+        "title": "Orden PJC/1285/2026, de 28 de noviembre, por la que se crea el órgano administrativo encargado de la ejecución del programa de apoyo a la celebración del acontecimiento de excepcional interés público «Viaje Apostólico de Su Santidad el Papa León XIV a España»."
       },
-      "https://www.boe.es/boe/dias/2026/11/16/pdfs/BOE-A-2026-23895.pdf": {
-        "fingerprint": "cb0f189e4e441acf417530782e7afd21ccd1ed6b3e385eb69dda6ab51421c94d",
-        "title": "Resolución de 11 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se publican los nuevos precios de venta, antes de impuestos, de los gases licuados del petróleo por canalización."
-      },
-      "https://www.boe.es/boe/dias/2026/11/16/pdfs/BOE-A-2026-23896.pdf": {
-        "fingerprint": "e078844faac099cc30f36063181ef08fe36f3b81295b0b9fb84d79991a609c99",
-        "title": "Resolución de 12 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se publican los nuevos precios máximos de venta, antes de impuestos, del butano comercial envasado en envases de carga igual o superior a 8 kg, e inferior a 20 kg, excluidos los envases de mezcla para usos de los gases licuados del petróleo como carburante."
-      },
-      "https://www.boe.es/boe/dias/2026/11/16/pdfs/BOE-A-2026-23897.pdf": {
-        "fingerprint": "2f17a1f486aa6a72cf6a43032e53a205cb8fded36d6140e8851ba34e2e5f868e",
-        "title": "Sentencia de 15 de octubre de 2026, de la Sala Tercera del Tribunal Supremo, que estima el recurso contencioso-administrativo 396/2025, interpuesto en nombre y representación de la Asociación Regional Andaluza de Productores de Ganado Porcino y de la Dehesa Española contra el Real Decreto 809/2025, de 16 de septiembre, por el que se modifica el Real Decreto 1135/2002, de 31 de octubre, relativo a las normas mínimas para la protección de cerdos."
+      "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25184.pdf": {
+        "fingerprint": "95654e6d71d7a4a242124afceb74a892193ea399388ebd8c816823afa6f505c8",
+        "title": "Orden PJC/1286/2026, de 28 de noviembre, por la que se modifica la Orden PJC/439/2024, de 10 de mayo, por la que se crean y regulan Juntas de Contratación y Mesas de Contratación en el Ministerio de la Presidencia, Justicia y Relaciones con las Cortes."
       }
     }
   },
   "bocm-ultimos-boletines": {
     "url": "https://www.bocm.es/boletines.rss",
-    "checked_at": "2026-11-16T13:46:58+00:00",
+    "checked_at": "2026-12-02T00:00:21+00:00",
     "last_successful_check": "2026-11-01T11:53:56+00:00",
     "status": "error",
     "error": "Error consultando https://www.bocm.es/boletines.rss: The read operation timed out",
@@ -118,7 +110,7 @@
   },
   "comunidad-madrid-novedades": {
     "url": "https://www.comunidad.madrid/rss.xml?q=/rss.xml",
-    "checked_at": "2026-11-16T13:46:58+00:00",
+    "checked_at": "2026-12-02T00:00:21+00:00",
     "last_successful_check": "2026-10-18T15:57:39+00:00",
     "status": "error",
     "error": "Error consultando https://www.comunidad.madrid/rss.xml?q=/rss.xml: HTTP Error 404: Not Found",
@@ -167,32 +159,32 @@
   },
   "inss-prestacion-nacimiento-cuidado": {
     "url": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/6b96a085-4dc0-47af-b2cb-97e00716791e",
-    "checked_at": "2026-11-16T13:46:58+00:00",
-    "last_successful_check": "2026-11-16T13:46:58+00:00",
+    "checked_at": "2026-12-02T00:00:22+00:00",
+    "last_successful_check": "2026-12-02T00:00:22+00:00",
     "status": "ok",
     "entries": {
       "inss-prestacion-nacimiento-cuidado": {
-        "fingerprint": "cf7db39ef2b177c9c9237a68bf364ff84b093c5e533fa2dab1cf8ed4ed0853f2",
-        "title": "Seguridad Social: Prestaciones / Pensiones de Trabajadores"
+        "fingerprint": "c6fac5ceee43bb24dea6079168fc35b4fe3b038c8d1c1b1288e68ae9201c9f97",
+        "title": "Seguridad Social: Prestations / pensions de travailleurs"
       }
     }
   },
   "justicia-inscripcion-nacimiento": {
     "url": "https://www.mjusticia.gob.es/es/ciudadania/tramites/inscripcion-nacimiento",
-    "checked_at": "2026-11-16T13:47:00+00:00",
-    "last_successful_check": "2026-11-16T13:47:00+00:00",
+    "checked_at": "2026-12-02T00:00:23+00:00",
+    "last_successful_check": "2026-12-02T00:00:23+00:00",
     "status": "ok",
     "entries": {
       "justicia-inscripcion-nacimiento": {
-        "fingerprint": "0a06da19df3f27bac898b870c7d7674477301109902c6a98615dc67d4b7b2061",
-        "title": "Inscripción de Nacimiento - Trámites y gestiones personales"
+        "fingerprint": "cae329004cde9c1262e0e15875dcd7f3c0e34426a53d7e58d9f88374775df8a7",
+        "title": "Inscripción de Nacimiento - mjusticia.es"
       }
     }
   },
   "aeat-ayuda-manuales": {
     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos.html",
-    "checked_at": "2026-11-16T13:47:00+00:00",
-    "last_successful_check": "2026-11-16T13:47:00+00:00",
+    "checked_at": "2026-12-02T00:00:24+00:00",
+    "last_successful_check": "2026-12-02T00:00:24+00:00",
     "status": "ok",
     "entries": {
       "aeat-ayuda-manuales": {
@@ -203,7 +195,7 @@
   },
   "madrid-ayudas-natalidad": {
     "url": "https://www.comunidad.madrid/asuntos-sociales/ayudas-economicas-natalidad?q=/asuntos-sociales/ayudas-economicas-natalidad",
-    "checked_at": "2026-11-16T13:47:00+00:00",
+    "checked_at": "2026-12-02T00:00:24+00:00",
     "last_successful_check": "2026-10-18T15:57:41+00:00",
     "status": "error",
     "error": "Error consultando https://www.comunidad.madrid/asuntos-sociales/ayudas-economicas-natalidad?q=/asuntos-sociales/ayudas-economicas-natalidad: HTTP Error 404: Not Found",
@@ -216,7 +208,7 @@
   },
   "madrid-admision-escuelas-infantiles": {
     "url": "https://www.comunidad.madrid/educacion/haz-tu-solicitud-admision-primer-ciclo-educacion-infantil?q=/educacion/haz-tu-solicitud-admision-primer-ciclo-educacion-infantil",
-    "checked_at": "2026-11-16T13:47:00+00:00",
+    "checked_at": "2026-12-02T00:00:24+00:00",
     "last_successful_check": "2026-10-18T15:57:42+00:00",
     "status": "error",
     "error": "Error consultando https://www.comunidad.madrid/educacion/haz-tu-solicitud-admision-primer-ciclo-educacion-infantil?q=/educacion/haz-tu-solicitud-admision-primer-ciclo-educacion-infantil: HTTP Error 404: Not Found",
@@ -229,7 +221,7 @@
   },
   "madrid-becas-primer-ciclo-infantil": {
     "url": "https://www.comunidad.madrid/educacion/becas-primer-ciclo-educacion-infantil-centros-privados-autorizados?q=/educacion/becas-primer-ciclo-educacion-infantil-centros-privados-autorizados",
-    "checked_at": "2026-11-16T13:47:00+00:00",
+    "checked_at": "2026-12-02T00:00:24+00:00",
     "last_successful_check": "2026-10-18T15:57:42+00:00",
     "status": "error",
     "error": "Error consultando https://www.comunidad.madrid/educacion/becas-primer-ciclo-educacion-infantil-centros-privados-autorizados?q=/educacion/becas-primer-ciclo-educacion-infantil-centros-privados-autorizados: HTTP Error 404: Not Found",
@@ -242,7 +234,7 @@
   },
   "madrid-tarjeta-sanitaria": {
     "url": "https://www.comunidad.madrid/salud/tarjeta-sanitaria?q=/salud/tarjeta-sanitaria",
-    "checked_at": "2026-11-16T13:47:00+00:00",
+    "checked_at": "2026-12-02T00:00:24+00:00",
     "last_successful_check": "2026-10-18T15:57:42+00:00",
     "status": "error",
     "error": "Error consultando https://www.comunidad.madrid/salud/tarjeta-sanitaria?q=/salud/tarjeta-sanitaria: HTTP Error 404: Not Found",
