@@ -1,116 +1,115 @@
 {
   "boe-disposiciones-generales": {
     "url": "https://www.boe.es/rss/boe.php?s=1",
-    "checked_at": "2026-12-01T23:59:44+00:00",
-    "last_successful_check": "2026-12-01T23:59:44+00:00",
+    "checked_at": "2026-12-16T16:04:53+00:00",
+    "last_successful_check": "2026-12-16T16:04:53+00:00",
     "status": "ok",
     "entries": {
-      "https://www.boe.es/boe/dias/2026/12/01/": {
-        "fingerprint": "1e752b4ca6b94620b211fc7e4a82ff79b3afaea1a8fbdd4b5da1e33b7110649a",
+      "https://www.boe.es/boe/dias/2026/12/16/": {
+        "fingerprint": "ed09b641ce42ccc284c960c6250b1b282be0c9c1572cf69235bae8eb3ef95b7b",
         "title": "Sumario"
       },
-      "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25183.pdf": {
-        "fingerprint": "8fae1492ce3edd7f8b71ce7ddfe31942cb1ad8c654a85360b55efcf313d137c8",
-        "title": "Orden PJC/1285/2026, de 28 de noviembre, por la que se crea el órgano administrativo encargado de la ejecución del programa de apoyo a la celebración del acontecimiento de excepcional interés público «Viaje Apostólico de Su Santidad el Papa León XIV a España»."
+      "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-A-2026-26373.pdf": {
+        "fingerprint": "0875e047ab3dbbf2ac350a6473d1f79c971d3b6fdc18ee7a4ef80608bd369c8e",
+        "title": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social."
       },
-      "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25184.pdf": {
-        "fingerprint": "95654e6d71d7a4a242124afceb74a892193ea399388ebd8c816823afa6f505c8",
-        "title": "Orden PJC/1286/2026, de 28 de noviembre, por la que se modifica la Orden PJC/439/2024, de 10 de mayo, por la que se crean y regulan Juntas de Contratación y Mesas de Contratación en el Ministerio de la Presidencia, Justicia y Relaciones con las Cortes."
+      "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-A-2026-26374.pdf": {
+        "fingerprint": "b01cc48345930be59da5efc2cc09002c149e636c2dbf607e43e73c32a11df913",
+        "title": "Renovación del Acuerdo Administrativo entre la Secretaría de Estado de Vivienda y Agenda Urbana y el Programa de las Naciones Unidas para los asentamientos humanos, hecho en Nairobi y Madrid el 14 y 19 de octubre de 2026."
       }
     }
   },
   "bocm-ultimos-boletines": {
     "url": "https://www.bocm.es/boletines.rss",
-    "checked_at": "2026-12-02T00:00:21+00:00",
-    "last_successful_check": "2026-11-01T11:53:56+00:00",
-    "status": "error",
-    "error": "Error consultando https://www.bocm.es/boletines.rss: The read operation timed out",
+    "checked_at": "2026-12-16T16:04:54+00:00",
+    "last_successful_check": "2026-12-16T16:04:54+00:00",
+    "status": "ok",
     "entries": {
-      "967157 at https://www.bocm.es": {
-        "fingerprint": "17c7bb4901bc77b7a4141b84533fbceb0f5a0c026daf74e03c6c104d1ef0b4ae",
-        "title": "BOCM - Nº 262"
+      "970135 at https://www.bocm.es": {
+        "fingerprint": "fa351cb36f5e5498fb891169ecbcb9b81cc1f0b2efb92b40ba3bd0321253180e",
+        "title": "BOCM - Nº 301"
       },
-      "966889 at https://www.bocm.es": {
-        "fingerprint": "e7b6a372219d2815234693d86ad14c4d67d156565bd122290ba9b108bee0cfc1",
-        "title": "BOCM - Nº 261"
+      "970022 at https://www.bocm.es": {
+        "fingerprint": "448bbed284ba21463e7487c1bdc6959fa4a28a2e75686fe5b1931be02c4e1d66",
+        "title": "BOCM - Nº 300"
       },
-      "966790 at https://www.bocm.es": {
-        "fingerprint": "41df4b2a8ae12a7bdcb15f083c7b429095beda637cc946c6d1f437a7b5209bab",
-        "title": "BOCM - Nº 260"
+      "969930 at https://www.bocm.es": {
+        "fingerprint": "822938a5633da0ddfd56eb0dbc3145486e4ac5d4024a6a64e79841710af9400f",
+        "title": "BOCM - Nº 299"
       },
-      "966753 at https://www.bocm.es": {
-        "fingerprint": "4db81eaafd7d2bf9668ff853ebfa327218cba737ba0328217d69157aaaefd96f",
-        "title": "BOCM - Nº 258"
+      "969903 at https://www.bocm.es": {
+        "fingerprint": "c7c143b22bf3849ab46c87881d08ecb73bde1a637f24272cf67c05a3c503102a",
+        "title": "BOCM - Nº 298"
       },
-      "966887 at https://www.bocm.es": {
-        "fingerprint": "6ed5b7997d9fdce77eba36401b0ac510a5418db58371eb8cff88a3b8f4e18d08",
-        "title": "BOCM - Nº 259"
+      "969797 at https://www.bocm.es": {
+        "fingerprint": "c7a2740881d35dc5a9edcbf5633d7c302d478d11ea498bd76f281e1a978df8a3",
+        "title": "BOCM - Nº 297"
       },
-      "966673 at https://www.bocm.es": {
-        "fingerprint": "ea68d5741cdd6f13507939079a63870afb5e8319514aa293ea741dc4ecc88a41",
-        "title": "BOCM - Nº 257"
+      "969517 at https://www.bocm.es": {
+        "fingerprint": "9996a60ce2ce185f8b091938c12f964d91264bf5f9d95daf172eba0c6f257141",
+        "title": "BOCM - Nº 296"
       },
-      "966419 at https://www.bocm.es": {
-        "fingerprint": "d7411d040979d5a51ada6e9a0f02672d7c6d92b637b4b57c2fc9d91eda3bf87b",
-        "title": "BOCM - Nº 255"
+      "969403 at https://www.bocm.es": {
+        "fingerprint": "1e04833c90be572a70f135450e13f31d3477d1e0bde40a22e275cf904a433092",
+        "title": "BOCM - Nº 295"
       },
-      "966664 at https://www.bocm.es": {
-        "fingerprint": "cb7391534f6f7c1097b48faf8553c8eeb721577128017a130cb72cf351f08216",
-        "title": "BOCM - Nº 256"
+      "969290 at https://www.bocm.es": {
+        "fingerprint": "2382db89c175ac77d323913500e7a6d22cdc044fd893b71c2dd935187b149536",
+        "title": "BOCM - Nº 294"
       },
-      "966287 at https://www.bocm.es": {
-        "fingerprint": "2885906a2fb892de3983c710f7910e07d7e489403db219bafa0d4fa99d502514",
-        "title": "BOCM - Nº 254"
+      "969272 at https://www.bocm.es": {
+        "fingerprint": "89c06401ee63d4dab0304be94f0262cd5721568e6ccfe7ab7b90e3342335a5cc",
+        "title": "BOCM - Nº 293"
       },
-      "966100 at https://www.bocm.es": {
-        "fingerprint": "12c81de600570ff4456a2ebcd44d4f7e4d317ca803696bc2c1893fbf9b43be96",
-        "title": "BOCM - Nº 253"
+      "969386 at https://www.bocm.es": {
+        "fingerprint": "aeb26ef5173f2c6a8913b388389d8d16689c890469ac5072b7d35385132c6cec",
+        "title": "BOCM - Nº 292"
       },
-      "965942 at https://www.bocm.es": {
-        "fingerprint": "b335383f595a94dc890f73b0cef004d14197bd419f2ee061c53d594d6ea19348",
-        "title": "BOCM - Nº 252"
+      "969307 at https://www.bocm.es": {
+        "fingerprint": "9eb2703416d1acdf5fcdc710ae3ad1184774b4744ffc72a4f5f6540115048ba7",
+        "title": "BOCM - Nº 291"
       },
-      "965849 at https://www.bocm.es": {
-        "fingerprint": "c8f1e643b2e996dcb9e9bcaaa9689041280b4bfa70b42804894ea394d4590014",
-        "title": "BOCM - Nº 251"
+      "969188 at https://www.bocm.es": {
+        "fingerprint": "bdd38d18b6d2e449e1ff3addd36b8d335f3795718807b72a4fc5b53dfd86cacb",
+        "title": "BOCM - Nº 290"
       },
-      "965783 at https://www.bocm.es": {
-        "fingerprint": "dfc306d0601df562de4a1f51ff1b2dab666d9a7fdefacff60f9948bacc4b6972",
-        "title": "BOCM - Nº 250"
+      "969103 at https://www.bocm.es": {
+        "fingerprint": "786840a7dd22ab03520bd716b4863ccae4299e9c4ccb6c45ed0c0dfa44ace08f",
+        "title": "BOCM - Nº 289"
       },
-      "965693 at https://www.bocm.es": {
-        "fingerprint": "beb347a07ea1631082cd6129951db62990f1b437aa90514eeb5323b1386325fd",
-        "title": "BOCM - Nº 249"
+      "969011 at https://www.bocm.es": {
+        "fingerprint": "ad61d38506e9992e36ee666eba1e075889a2e08d5d6eac5419ccf6018b54203a",
+        "title": "BOCM - Nº 288"
       },
-      "965669 at https://www.bocm.es": {
-        "fingerprint": "734ad1a7dc62b298a170472419b994e27b075681f3d04f0d99f70dde785fbd95",
-        "title": "BOCM - Nº 248"
+      "968924 at https://www.bocm.es": {
+        "fingerprint": "79831560251b85ea4b970c21dd6b66cd57a00ce327284a5eae249703984285f4",
+        "title": "BOCM - Nº 287"
       },
-      "965586 at https://www.bocm.es": {
-        "fingerprint": "1e9aacdd999cea87c2b45ee091ea6466ecf0ba8642d14aa2307c5e3415ecc631",
-        "title": "BOCM - Nº 247"
+      "968903 at https://www.bocm.es": {
+        "fingerprint": "82caf35a78f09d48888ec14f57872b5ba96a6caa17e6f54163e5fdb3d457bff2",
+        "title": "BOCM - Nº 286"
       },
-      "965320 at https://www.bocm.es": {
-        "fingerprint": "d904fa1a0cadc11d1e762e0e01052412ba76d6367329e3531c29fe3ee2564556",
-        "title": "BOCM - Nº 246"
+      "968798 at https://www.bocm.es": {
+        "fingerprint": "fb850b30ac5a7695c627222be2c10b2d384d0e5dd1f02019bf0921662114ecef",
+        "title": "BOCM - Nº 285"
       },
-      "965230 at https://www.bocm.es": {
-        "fingerprint": "36471730677a982dd48869c9c5abb2dbc9b27d54e925f81db2854c5e02d40c8f",
-        "title": "BOCM - Nº 245"
+      "968719 at https://www.bocm.es": {
+        "fingerprint": "3fc3ba96a9d93301e841054024b713ba122b144352aec61133e8a4747d8002aa",
+        "title": "BOCM - Nº 284"
       },
-      "965101 at https://www.bocm.es": {
-        "fingerprint": "1c453961551e774920956a5695d65739ba77d5c0bb65eb24ba0cef2e1a17f2d0",
-        "title": "BOCM - Nº 244"
+      "968651 at https://www.bocm.es": {
+        "fingerprint": "ab57c50d4f4dca3dfb31d14acc857d3ce25e5c3187f0c3dbd05a66a64cbc3ec5",
+        "title": "BOCM - Nº 283"
       },
-      "965078 at https://www.bocm.es": {
-        "fingerprint": "a19a2bff3d700d962b18e2873c559da13652d538a8cb9d3c85b87f7f54e9c4c3",
-        "title": "BOCM - Nº 243"
+      "968554 at https://www.bocm.es": {
+        "fingerprint": "6d361c923e247e103711dd101e3587f5d3fec5eb9324096468f4198d76c97005",
+        "title": "BOCM - Nº 282"
       }
     }
   },
   "comunidad-madrid-novedades": {
     "url": "https://www.comunidad.madrid/rss.xml?q=/rss.xml",
-    "checked_at": "2026-12-02T00:00:21+00:00",
+    "checked_at": "2026-12-16T16:04:54+00:00",
     "last_successful_check": "2026-10-18T15:57:39+00:00",
     "status": "error",
     "error": "Error consultando https://www.comunidad.madrid/rss.xml?q=/rss.xml: HTTP Error 404: Not Found",
@@ -159,20 +158,20 @@
   },
   "inss-prestacion-nacimiento-cuidado": {
     "url": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/6b96a085-4dc0-47af-b2cb-97e00716791e",
-    "checked_at": "2026-12-02T00:00:22+00:00",
-    "last_successful_check": "2026-12-02T00:00:22+00:00",
+    "checked_at": "2026-12-16T16:04:55+00:00",
+    "last_successful_check": "2026-12-16T16:04:55+00:00",
     "status": "ok",
     "entries": {
       "inss-prestacion-nacimiento-cuidado": {
-        "fingerprint": "c6fac5ceee43bb24dea6079168fc35b4fe3b038c8d1c1b1288e68ae9201c9f97",
-        "title": "Seguridad Social: Prestations / pensions de travailleurs"
+        "fingerprint": "d6b2bda258dea0b957d1667d96558334700daa75f9077d963f2ea6a106a79b33",
+        "title": "Seguridad Social: Benefits / Pensions for Workers"
       }
     }
   },
   "justicia-inscripcion-nacimiento": {
     "url": "https://www.mjusticia.gob.es/es/ciudadania/tramites/inscripcion-nacimiento",
-    "checked_at": "2026-12-02T00:00:23+00:00",
-    "last_successful_check": "2026-12-02T00:00:23+00:00",
+    "checked_at": "2026-12-16T16:04:56+00:00",
+    "last_successful_check": "2026-12-16T16:04:56+00:00",
     "status": "ok",
     "entries": {
       "justicia-inscripcion-nacimiento": {
@@ -183,19 +182,19 @@
   },
   "aeat-ayuda-manuales": {
     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos.html",
-    "checked_at": "2026-12-02T00:00:24+00:00",
-    "last_successful_check": "2026-12-02T00:00:24+00:00",
+    "checked_at": "2026-12-16T16:04:57+00:00",
+    "last_successful_check": "2026-12-16T16:04:57+00:00",
     "status": "ok",
     "entries": {
       "aeat-ayuda-manuales": {
-        "fingerprint": "53da3a8e3a1cd0989c9268be4eaf27f577ebe052e79119025607da514e1306a6",
-        "title": "Agencia Tributaria: Manuales, vídeos y folletos"
+        "fingerprint": "255ce2484df5c6edfcd8b318590571232b7f8aa52a48adb45668c982cac26073",
+        "title": ": Manuales, vídeos y folletos"
       }
     }
   },
   "madrid-ayudas-natalidad": {
     "url": "https://www.comunidad.madrid/asuntos-sociales/ayudas-economicas-natalidad?q=/asuntos-sociales/ayudas-economicas-natalidad",
-    "checked_at": "2026-12-02T00:00:24+00:00",
+    "checked_at": "2026-12-16T16:04:57+00:00",
     "last_successful_check": "2026-10-18T15:57:41+00:00",
     "status": "error",
     "error": "Error consultando https://www.comunidad.madrid/asuntos-sociales/ayudas-economicas-natalidad?q=/asuntos-sociales/ayudas-economicas-natalidad: HTTP Error 404: Not Found",
@@ -208,7 +207,7 @@
   },
   "madrid-admision-escuelas-infantiles": {
     "url": "https://www.comunidad.madrid/educacion/haz-tu-solicitud-admision-primer-ciclo-educacion-infantil?q=/educacion/haz-tu-solicitud-admision-primer-ciclo-educacion-infantil",
-    "checked_at": "2026-12-02T00:00:24+00:00",
+    "checked_at": "2026-12-16T16:04:57+00:00",
     "last_successful_check": "2026-10-18T15:57:42+00:00",
     "status": "error",
     "error": "Error consultando https://www.comunidad.madrid/educacion/haz-tu-solicitud-admision-primer-ciclo-educacion-infantil?q=/educacion/haz-tu-solicitud-admision-primer-ciclo-educacion-infantil: HTTP Error 404: Not Found",
@@ -221,7 +220,7 @@
   },
   "madrid-becas-primer-ciclo-infantil": {
     "url": "https://www.comunidad.madrid/educacion/becas-primer-ciclo-educacion-infantil-centros-privados-autorizados?q=/educacion/becas-primer-ciclo-educacion-infantil-centros-privados-autorizados",
-    "checked_at": "2026-12-02T00:00:24+00:00",
+    "checked_at": "2026-12-16T16:04:57+00:00",
     "last_successful_check": "2026-10-18T15:57:42+00:00",
     "status": "error",
     "error": "Error consultando https://www.comunidad.madrid/educacion/becas-primer-ciclo-educacion-infantil-centros-privados-autorizados?q=/educacion/becas-primer-ciclo-educacion-infantil-centros-privados-autorizados: HTTP Error 404: Not Found",
@@ -234,7 +233,7 @@
   },
   "madrid-tarjeta-sanitaria": {
     "url": "https://www.comunidad.madrid/salud/tarjeta-sanitaria?q=/salud/tarjeta-sanitaria",
-    "checked_at": "2026-12-02T00:00:24+00:00",
+    "checked_at": "2026-12-16T16:04:57+00:00",
     "last_successful_check": "2026-10-18T15:57:42+00:00",
     "status": "error",
     "error": "Error consultando https://www.comunidad.madrid/salud/tarjeta-sanitaria?q=/salud/tarjeta-sanitaria: HTTP Error 404: Not Found",
